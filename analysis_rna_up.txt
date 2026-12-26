@@ -1,0 +1,526 @@
+
+
+
+
+
+Analysis Type:	PANTHER Overrepresentation Test (Released 20240807)
+Annotation Version and Release Date:	GO Ontology database DOI:   Released 2026-04-28
+Analyzed List:	rna_up.txt (Homo sapiens)
+Reference List:	Homo sapiens (all genes in database)
+Test Type:	FISHER
+Correction:	FDR
+GO biological process complete	Homo sapiens - REFLIST (20580)	rna_up.txt (1545)	rna_up.txt (expected)	rna_up.txt (over/under)	rna_up.txt (fold Enrichment)	rna_up.txt (raw P-value)	rna_up.txt (FDR)
+hypoxanthine biosynthetic process (GO:0046101)	3	3	.23	+	13.32	4.22E-04	1.51E-02
+negative regulation of hyaluronan biosynthetic process (GO:1900126)	3	3	.23	+	13.32	4.22E-04	1.50E-02
+heme B biosynthetic process (GO:0006785)	9	8	.68	+	11.84	8.34E-09	1.05E-06
+dTMP biosynthetic process (GO:0006231)	7	6	.53	+	11.42	1.16E-06	9.35E-05
+cholesterol biosynthetic process via lathosterol (GO:0033490)	19	16	1.43	+	11.22	7.38E-16	2.21E-13
+adenine transport (GO:0015853)	6	5	.45	+	11.10	1.33E-05	7.91E-04
+regulation of extracellular exosome assembly (GO:1903551)	6	5	.45	+	11.10	1.33E-05	7.88E-04
+isopentenyl diphosphate biosynthetic process, mevalonate pathway (GO:0019287)	5	4	.38	+	10.66	1.49E-04	6.34E-03
+mitochondrial electron transport, succinate to ubiquinone (GO:0006121)	5	4	.38	+	10.66	1.49E-04	6.32E-03
+isopentenyl diphosphate biosynthetic process (GO:0009240)	5	4	.38	+	10.66	1.49E-04	6.30E-03
+isoprenoid biosynthetic process via mevalonate (GO:1902767)	9	7	.68	+	10.36	4.17E-07	3.78E-05
+farnesyl diphosphate biosynthetic process, mevalonate pathway (GO:0010142)	9	7	.68	+	10.36	4.17E-07	3.75E-05
+cholesterol biosynthetic process via desmosterol (GO:0033489)	20	15	1.50	+	9.99	1.38E-13	2.87E-11
+target-directed miRNA degradation (GO:0140958)	4	3	.30	+	9.99	1.59E-03	4.53E-02
+hypoxanthine metabolic process (GO:0046100)	4	3	.30	+	9.99	1.59E-03	4.52E-02
+geranylgeranyl diphosphate biosynthetic process (GO:0033386)	8	6	.60	+	9.99	4.35E-06	3.10E-04
+response to platinum ion (GO:0070541)	4	3	.30	+	9.99	1.59E-03	4.51E-02
+cytotoxic T cell degranulation (GO:0043316)	4	3	.30	+	9.99	1.59E-03	4.51E-02
+pyrimidine deoxyribonucleoside monophosphate biosynthetic process (GO:0009177)	8	6	.60	+	9.99	4.35E-06	3.09E-04
+hemoglobin biosynthetic process (GO:0042541)	4	3	.30	+	9.99	1.59E-03	4.50E-02
+protein localization to CENP-A containing chromatin (GO:0061644)	4	3	.30	+	9.99	1.59E-03	4.49E-02
+positive regulation of extracellular exosome assembly (GO:1903553)	4	3	.30	+	9.99	1.59E-03	4.48E-02
+microvillus assembly (GO:0030033)	4	3	.30	+	9.99	1.59E-03	4.47E-02
+regulation of low-density lipoprotein particle receptor catabolic process (GO:0032803)	7	5	.53	+	9.51	4.38E-05	2.32E-03
+farnesyl diphosphate biosynthetic process (GO:0045337)	10	7	.75	+	9.32	1.30E-06	1.04E-04
+zymosterol biosynthetic process (GO:0036197)	16	11	1.20	+	9.16	1.27E-09	1.78E-07
+zymosterol metabolic process (GO:0036196)	16	11	1.20	+	9.16	1.27E-09	1.76E-07
+secondary alcohol biosynthetic process (GO:1902653)	30	20	2.25	+	8.88	4.17E-16	1.30E-13
+heme A biosynthetic process (GO:0006784)	9	6	.68	+	8.88	1.22E-05	7.31E-04
+cholesterol biosynthetic process (GO:0006695)	30	20	2.25	+	8.88	4.17E-16	1.27E-13
+geranylgeranyl diphosphate metabolic process (GO:0033385)	9	6	.68	+	8.88	1.22E-05	7.28E-04
+farnesyl diphosphate metabolic process (GO:0045338)	12	8	.90	+	8.88	3.73E-07	3.47E-05
+hemoglobin metabolic process (GO:0020027)	6	4	.45	+	8.88	4.20E-04	1.50E-02
+deoxyribonucleoside monophosphate biosynthetic process (GO:0009157)	12	8	.90	+	8.88	3.73E-07	3.45E-05
+isopentenyl diphosphate metabolic process (GO:0046490)	6	4	.45	+	8.88	4.20E-04	1.50E-02
+sterol biosynthetic process (GO:0016126)	31	20	2.33	+	8.59	1.09E-15	3.20E-13
+mitochondrial electron transport, ubiquinol to cytochrome c (GO:0006122)	14	9	1.05	+	8.56	1.05E-07	1.12E-05
+regulation of intracellular cholesterol transport (GO:0032383)	8	5	.60	+	8.33	1.09E-04	4.89E-03
+regulation of intracellular sterol transport (GO:0032380)	8	5	.60	+	8.33	1.09E-04	4.87E-03
+carbon dioxide transport (GO:0015670)	13	8	.98	+	8.20	9.06E-07	7.56E-05
+tRNA 5'-leader removal (GO:0001682)	12	7	.90	+	7.77	7.50E-06	4.80E-04
+pyrimidine deoxyribonucleotide biosynthetic process (GO:0009221)	12	7	.90	+	7.77	7.50E-06	4.78E-04
+tetrahydrobiopterin biosynthetic process (GO:0006729)	7	4	.53	+	7.61	9.21E-04	2.87E-02
+chaperone-mediated autophagy (GO:0061684)	7	4	.53	+	7.61	9.21E-04	2.87E-02
+amyloid-beta clearance by transcytosis (GO:0150093)	7	4	.53	+	7.61	9.21E-04	2.86E-02
+regulation of intracellular lipid transport (GO:0032377)	9	5	.68	+	7.40	2.31E-04	9.13E-03
+2'-deoxyribonucleotide biosynthetic process (GO:0009265)	18	10	1.35	+	7.40	1.38E-07	1.43E-05
+deoxyribose phosphate biosynthetic process (GO:0046385)	18	10	1.35	+	7.40	1.38E-07	1.42E-05
+positive regulation of ferroptosis (GO:0160020)	11	6	.83	+	7.27	5.89E-05	2.94E-03
+transcription elongation by RNA polymerase I (GO:0006362)	13	7	.98	+	7.17	1.52E-05	8.86E-04
+CENP-A containing chromatin assembly (GO:0034080)	10	5	.75	+	6.66	4.33E-04	1.51E-02
+dAMP metabolic process (GO:0046053)	8	4	.60	+	6.66	1.73E-03	4.78E-02
+ganglioside catabolic process (GO:0006689)	8	4	.60	+	6.66	1.73E-03	4.77E-02
+cellular response to iron ion (GO:0071281)	8	4	.60	+	6.66	1.73E-03	4.76E-02
+centrosome separation (GO:0051299)	8	4	.60	+	6.66	1.73E-03	4.75E-02
+tRNA 5'-end processing (GO:0099116)	16	8	1.20	+	6.66	7.38E-06	4.75E-04
+nucleobase-containing small molecule interconversion (GO:0015949)	8	4	.60	+	6.66	1.73E-03	4.74E-02
+pyrimidine deoxyribonucleoside triphosphate metabolic process (GO:0009211)	8	4	.60	+	6.66	1.73E-03	4.73E-02
+heme biosynthetic process (GO:0006783)	25	12	1.88	+	6.39	6.36E-08	7.00E-06
+proteasomal ubiquitin-independent protein catabolic process (GO:0010499)	19	9	1.43	+	6.31	3.42E-06	2.49E-04
+mitochondrial ATP synthesis coupled electron transport (GO:0042775)	85	40	6.38	+	6.27	6.69E-23	6.58E-20
+ATP synthesis coupled electron transport (GO:0042773)	85	40	6.38	+	6.27	6.69E-23	6.14E-20
+oxidative phosphorylation (GO:0006119)	107	50	8.03	+	6.22	4.12E-28	5.68E-25
+termination of RNA polymerase I transcription (GO:0006363)	15	7	1.13	+	6.22	4.98E-05	2.59E-03
+nucleolar large rRNA transcription by RNA polymerase I (GO:0042790)	15	7	1.13	+	6.22	4.98E-05	2.58E-03
+aerobic electron transport chain (GO:0019646)	84	39	6.31	+	6.18	4.30E-22	3.69E-19
+proton motive force-driven mitochondrial ATP synthesis (GO:0042776)	65	30	4.88	+	6.15	3.20E-17	1.19E-14
+dTMP metabolic process (GO:0046073)	13	6	.98	+	6.15	1.92E-04	7.93E-03
+deoxyribonucleoside triphosphate metabolic process (GO:0009200)	13	6	.98	+	6.15	1.92E-04	7.90E-03
+oxygen transport (GO:0015671)	13	6	.98	+	6.15	1.92E-04	7.88E-03
+respiratory electron transport chain (GO:0022904)	95	43	7.13	+	6.03	1.15E-23	1.22E-20
+proton motive force-driven ATP synthesis (GO:0015986)	73	33	5.48	+	6.02	1.84E-18	8.75E-16
+synaptic vesicle lumen acidification (GO:0097401)	16	7	1.20	+	5.83	8.28E-05	3.88E-03
+electron transport chain (GO:0022900)	104	45	7.81	+	5.76	1.07E-23	1.23E-20
+ATP biosynthetic process (GO:0006754)	79	34	5.93	+	5.73	3.76E-18	1.67E-15
+porphyrin-containing compound biosynthetic process (GO:0006779)	28	12	2.10	+	5.71	3.01E-07	2.91E-05
+tetrapyrrole biosynthetic process (GO:0033014)	28	12	2.10	+	5.71	3.01E-07	2.89E-05
+proteasome assembly (GO:0043248)	14	6	1.05	+	5.71	3.14E-04	1.18E-02
+purine deoxyribonucleoside monophosphate metabolic process (GO:0009170)	14	6	1.05	+	5.71	3.14E-04	1.18E-02
+gas transport (GO:0015669)	19	8	1.43	+	5.61	3.53E-05	1.91E-03
+purine nucleobase transport (GO:0006863)	12	5	.90	+	5.55	1.20E-03	3.57E-02
+T cell mediated cytotoxicity (GO:0001913)	12	5	.90	+	5.55	1.20E-03	3.56E-02
+protein insertion into mitochondrial inner membrane (GO:0045039)	12	5	.90	+	5.55	1.20E-03	3.56E-02
+erythrocyte development (GO:0048821)	24	10	1.80	+	5.55	4.08E-06	2.95E-04
+mitochondrial electron transport, cytochrome c to oxygen (GO:0006123)	22	9	1.65	+	5.45	1.50E-05	8.81E-04
+mitochondrial electron transport, NADH to ubiquinone (GO:0006120)	44	18	3.30	+	5.45	8.12E-10	1.20E-07
+one-carbon compound transport (GO:0019755)	22	9	1.65	+	5.45	1.50E-05	8.78E-04
+purine ribonucleoside triphosphate biosynthetic process (GO:0009206)	89	36	6.68	+	5.39	4.60E-18	1.98E-15
+purine nucleoside triphosphate biosynthetic process (GO:0009145)	89	36	6.68	+	5.39	4.60E-18	1.92E-15
+hydrogen peroxide catabolic process (GO:0042744)	15	6	1.13	+	5.33	4.91E-04	1.67E-02
+regulation of ferroptosis (GO:0110075)	33	13	2.48	+	5.25	3.15E-07	2.99E-05
+cell cycle DNA replication (GO:0044786)	23	9	1.73	+	5.21	2.30E-05	1.31E-03
+terpenoid biosynthetic process (GO:0016114)	23	9	1.73	+	5.21	2.30E-05	1.30E-03
+regulation of single stranded viral RNA replication via double stranded DNA intermediate (GO:0045091)	13	5	.98	+	5.12	1.83E-03	4.97E-02
+acetyl-CoA metabolic process (GO:0006084)	26	10	1.95	+	5.12	9.60E-06	5.90E-04
+endosomal lumen acidification (GO:0048388)	13	5	.98	+	5.12	1.83E-03	4.96E-02
+Golgi lumen acidification (GO:0061795)	13	5	.98	+	5.12	1.83E-03	4.95E-02
+nucleobase transport (GO:0015851)	13	5	.98	+	5.12	1.83E-03	4.94E-02
+nucleoside triphosphate biosynthetic process (GO:0009142)	105	40	7.88	+	5.07	8.45E-19	4.16E-16
+aerobic respiration (GO:0009060)	182	69	13.66	+	5.05	2.57E-31	5.90E-28
+regulation of cellular response to heat (GO:1900034)	16	6	1.20	+	5.00	7.36E-04	2.39E-02
+ribonucleoside triphosphate biosynthetic process (GO:0009201)	97	36	7.28	+	4.94	1.25E-16	4.09E-14
+cellular respiration (GO:0045333)	198	72	14.86	+	4.84	2.92E-31	5.73E-28
+nuclear DNA replication (GO:0033260)	22	8	1.65	+	4.84	1.22E-04	5.38E-03
+glucose catabolic process to pyruvate (GO:0061718)	25	9	1.88	+	4.80	5.01E-05	2.57E-03
+canonical glycolysis (GO:0061621)	25	9	1.88	+	4.80	5.01E-05	2.56E-03
+alcohol biosynthetic process (GO:0046165)	81	29	6.08	+	4.77	3.34E-13	6.67E-11
+termination of RNA polymerase III transcription (GO:0006386)	17	6	1.28	+	4.70	1.07E-03	3.25E-02
+pyrimidine nucleoside monophosphate biosynthetic process (GO:0009130)	20	7	1.50	+	4.66	4.30E-04	1.50E-02
+synaptic vesicle maturation (GO:0016188)	23	8	1.73	+	4.63	1.75E-04	7.33E-03
+glycolytic process through glucose-6-phosphate (GO:0061620)	26	9	1.95	+	4.61	7.15E-05	3.44E-03
+glycolytic process through fructose-6-phosphate (GO:0061615)	26	9	1.95	+	4.61	7.15E-05	3.43E-03
+tricarboxylic acid cycle (GO:0006099)	29	10	2.18	+	4.59	2.94E-05	1.62E-03
+pigment biosynthetic process (GO:0046148)	36	12	2.70	+	4.44	7.03E-06	4.56E-04
+rRNA transcription (GO:0009303)	30	10	2.25	+	4.44	4.11E-05	2.19E-03
+hydrogen peroxide metabolic process (GO:0042743)	27	9	2.03	+	4.44	1.00E-04	4.56E-03
+metallo-sulfur cluster assembly (GO:0031163)	27	9	2.03	+	4.44	1.00E-04	4.55E-03
+pyrimidine deoxyribonucleoside monophosphate metabolic process (GO:0009176)	18	6	1.35	+	4.44	1.50E-03	4.28E-02
+iron-sulfur cluster assembly (GO:0016226)	27	9	2.03	+	4.44	1.00E-04	4.53E-03
+positive regulation of mitotic metaphase/anaphase transition (GO:0045842)	18	6	1.35	+	4.44	1.50E-03	4.27E-02
+negative regulation of ferroptosis (GO:0110076)	21	7	1.58	+	4.44	6.03E-04	2.00E-02
+ATP metabolic process (GO:0046034)	150	49	11.26	+	4.35	2.17E-19	1.24E-16
+heme metabolic process (GO:0042168)	43	14	3.23	+	4.34	1.68E-06	1.30E-04
+glucose catabolic process (GO:0006007)	28	9	2.10	+	4.28	1.38E-04	5.92E-03
+2'-deoxyribonucleotide metabolic process (GO:0009394)	50	16	3.75	+	4.26	4.00E-07	3.64E-05
+protein refolding (GO:0042026)	25	8	1.88	+	4.26	3.37E-04	1.24E-02
+steroid biosynthetic process (GO:0006694)	72	23	5.41	+	4.26	1.25E-09	1.78E-07
+positive regulation of mitotic sister chromatid separation (GO:1901970)	22	7	1.65	+	4.24	8.27E-04	2.62E-02
+mitochondrial protein import pathway (GO:7770058)	41	13	3.08	+	4.22	5.49E-06	3.69E-04
+isoprenoid biosynthetic process (GO:0008299)	29	9	2.18	+	4.13	1.87E-04	7.73E-03
+energy derivation by oxidation of organic compounds (GO:0015980)	247	76	18.54	+	4.10	1.87E-27	2.34E-24
+protein import into mitochondrial matrix (GO:0030150)	26	8	1.95	+	4.10	4.54E-04	1.57E-02
+purine nucleoside triphosphate metabolic process (GO:0009144)	177	54	13.29	+	4.06	1.09E-19	7.17E-17
+porphyrin-containing compound metabolic process (GO:0006778)	46	14	3.45	+	4.05	4.14E-06	2.99E-04
+regulation of attachment of spindle microtubules to kinetochore (GO:0051988)	23	7	1.73	+	4.05	1.11E-03	3.37E-02
+positive regulation of G2/M transition of mitotic cell cycle (GO:0010971)	23	7	1.73	+	4.05	1.11E-03	3.37E-02
+diol biosynthetic process (GO:0034312)	23	7	1.73	+	4.05	1.11E-03	3.36E-02
+purine ribonucleoside triphosphate metabolic process (GO:0009205)	172	52	12.91	+	4.03	8.15E-19	4.15E-16
+erythrocyte differentiation (GO:0030218)	73	22	5.48	+	4.01	9.68E-09	1.20E-06
+spindle checkpoint signaling (GO:0031577)	30	9	2.25	+	4.00	2.49E-04	9.70E-03
+pyrimidine nucleotide biosynthetic process (GO:0006221)	37	11	2.78	+	3.96	5.67E-05	2.84E-03
+nucleoside triphosphate metabolic process (GO:0009141)	197	58	14.79	+	3.92	3.32E-20	2.28E-17
+negative regulation of metaphase/anaphase transition of cell cycle (GO:1902100)	34	10	2.55	+	3.92	1.36E-04	5.89E-03
+negative regulation of chromosome separation (GO:1905819)	34	10	2.55	+	3.92	1.36E-04	5.87E-03
+purine ribonucleotide biosynthetic process (GO:0009152)	140	41	10.51	+	3.90	1.34E-14	3.28E-12
+positive regulation of mitotic cell cycle phase transition (GO:1901992)	79	23	5.93	+	3.88	9.39E-09	1.17E-06
+generation of precursor metabolites and energy (GO:0006091)	296	86	22.22	+	3.87	6.56E-29	1.00E-25
+response to iron ion (GO:0010039)	31	9	2.33	+	3.87	3.27E-04	1.22E-02
+pyrimidine deoxyribonucleotide metabolic process (GO:0009219)	31	9	2.33	+	3.87	3.27E-04	1.22E-02
+erythrocyte homeostasis (GO:0034101)	77	22	5.78	+	3.81	2.87E-08	3.29E-06
+negative regulation of chromosome segregation (GO:0051985)	35	10	2.63	+	3.81	1.78E-04	7.42E-03
+fatty-acyl-CoA biosynthetic process (GO:0046949)	28	8	2.10	+	3.81	7.90E-04	2.52E-02
+cholesterol metabolic process (GO:0008203)	84	24	6.31	+	3.81	6.80E-09	8.66E-07
+negative regulation of mitotic sister chromatid separation (GO:2000816)	32	9	2.40	+	3.75	4.25E-04	1.51E-02
+mitotic G2 DNA damage checkpoint signaling (GO:0007095)	32	9	2.40	+	3.75	4.25E-04	1.51E-02
+negative regulation of mitotic sister chromatid segregation (GO:0033048)	32	9	2.40	+	3.75	4.25E-04	1.50E-02
+negative regulation of sister chromatid segregation (GO:0033046)	32	9	2.40	+	3.75	4.25E-04	1.50E-02
+negative regulation of mitotic metaphase/anaphase transition (GO:0045841)	32	9	2.40	+	3.75	4.25E-04	1.49E-02
+secondary alcohol metabolic process (GO:1902652)	93	26	6.98	+	3.72	2.69E-09	3.63E-07
+DNA-templated transcription termination (GO:0006353)	43	12	3.23	+	3.72	5.26E-05	2.67E-03
+ribose phosphate biosynthetic process (GO:0046390)	162	45	12.16	+	3.70	6.04E-15	1.57E-12
+purine nucleotide biosynthetic process (GO:0006164)	170	47	12.76	+	3.68	1.84E-15	5.08E-13
+mitotic spindle assembly checkpoint signaling (GO:0007094)	29	8	2.18	+	3.67	1.02E-03	3.15E-02
+mitotic spindle checkpoint signaling (GO:0071174)	29	8	2.18	+	3.67	1.02E-03	3.14E-02
+spindle assembly checkpoint signaling (GO:0071173)	29	8	2.18	+	3.67	1.02E-03	3.13E-02
+cellular oxidant detoxification (GO:0098869)	77	21	5.78	+	3.63	1.43E-07	1.45E-05
+import into the mitochondrion (GO:0170036)	33	9	2.48	+	3.63	5.46E-04	1.85E-02
+tetrapyrrole metabolic process (GO:0033013)	55	15	4.13	+	3.63	8.54E-06	5.32E-04
+nucleotide biosynthetic process (GO:0009165)	202	55	15.16	+	3.63	1.57E-17	6.00E-15
+regulation of mitotic sister chromatid separation (GO:0010965)	70	19	5.26	+	3.62	6.02E-07	5.28E-05
+glycolytic process (GO:0006096)	37	10	2.78	+	3.60	2.94E-04	1.12E-02
+ribonucleotide biosynthetic process (GO:0009260)	156	42	11.71	+	3.59	1.56E-13	3.20E-11
+purine-containing compound biosynthetic process (GO:0072522)	231	62	17.34	+	3.58	3.01E-19	1.66E-16
+G2/M transition of mitotic cell cycle (GO:0000086)	45	12	3.38	+	3.55	8.58E-05	3.99E-03
+nucleoside monophosphate biosynthetic process (GO:0009124)	45	12	3.38	+	3.55	8.58E-05	3.97E-03
+myeloid cell development (GO:0061515)	45	12	3.38	+	3.55	8.58E-05	3.96E-03
+mitochondrial translation (GO:0032543)	109	29	8.18	+	3.54	1.19E-09	1.71E-07
+cell cycle G2/M phase transition (GO:0044839)	49	13	3.68	+	3.53	4.65E-05	2.45E-03
+regulation of spindle checkpoint (GO:0090231)	34	9	2.55	+	3.53	6.94E-04	2.28E-02
+unsaturated fatty acid biosynthetic process (GO:0006636)	38	10	2.85	+	3.51	3.72E-04	1.36E-02
+myeloid cell homeostasis (GO:0002262)	89	23	6.68	+	3.44	1.09E-07	1.15E-05
+proton transmembrane transport (GO:1902600)	186	48	13.96	+	3.44	1.71E-14	4.13E-12
+regulation of mitotic sister chromatid segregation (GO:0033047)	66	17	4.95	+	3.43	5.11E-06	3.50E-04
+regulation of protein localization to cell surface (GO:2000008)	35	9	2.63	+	3.43	8.73E-04	2.75E-02
+DNA-templated transcription elongation (GO:0006354)	74	19	5.56	+	3.42	1.52E-06	1.20E-04
+iron ion transport (GO:0006826)	43	11	3.23	+	3.41	2.51E-04	9.76E-03
+ADP metabolic process (GO:0046031)	47	12	3.53	+	3.40	1.35E-04	5.88E-03
+sterol metabolic process (GO:0016125)	94	24	7.06	+	3.40	7.45E-08	8.14E-06
+nucleoside phosphate biosynthetic process (GO:1901293)	284	72	21.32	+	3.38	1.37E-20	9.93E-18
+substantia nigra development (GO:0021762)	44	11	3.30	+	3.33	3.12E-04	1.17E-02
+ADP catabolic process (GO:0046032)	40	10	3.00	+	3.33	5.82E-04	1.95E-02
+vacuolar acidification (GO:0007035)	36	9	2.70	+	3.33	1.09E-03	3.31E-02
+transcription elongation by RNA polymerase II (GO:0006368)	60	15	4.50	+	3.33	2.67E-05	1.50E-03
+intracellular iron ion homeostasis (GO:0006879)	73	18	5.48	+	3.28	5.32E-06	3.61E-04
+purine ribonucleoside diphosphate metabolic process (GO:0009179)	57	14	4.28	+	3.27	6.08E-05	2.99E-03
+purine nucleoside diphosphate metabolic process (GO:0009135)	57	14	4.28	+	3.27	6.08E-05	2.98E-03
+positive regulation of cell cycle phase transition (GO:1901989)	98	24	7.36	+	3.26	1.75E-07	1.77E-05
+pyridine-containing compound catabolic process (GO:0072526)	45	11	3.38	+	3.26	3.86E-04	1.40E-02
+regulation of chromosome separation (GO:1905818)	82	20	6.16	+	3.25	1.95E-06	1.48E-04
+nucleoside diphosphate metabolic process (GO:0009132)	74	18	5.56	+	3.24	6.54E-06	4.33E-04
+nucleoside monophosphate metabolic process (GO:0009123)	79	19	5.93	+	3.20	4.37E-06	3.09E-04
+acyl-CoA biosynthetic process (GO:0071616)	46	11	3.45	+	3.19	4.73E-04	1.62E-02
+regulation of DNA-templated DNA replication (GO:0090329)	46	11	3.45	+	3.19	4.73E-04	1.62E-02
+animal organ regeneration (GO:0031100)	46	11	3.45	+	3.19	4.73E-04	1.61E-02
+pyridine nucleotide catabolic process (GO:0019364)	42	10	3.15	+	3.17	8.80E-04	2.77E-02
+purine ribonucleoside diphosphate catabolic process (GO:0009181)	42	10	3.15	+	3.17	8.80E-04	2.76E-02
+purine nucleoside diphosphate catabolic process (GO:0009137)	42	10	3.15	+	3.17	8.80E-04	2.76E-02
+protein localization to microtubule cytoskeleton (GO:0072698)	38	9	2.85	+	3.15	1.64E-03	4.59E-02
+negative regulation of mitotic nuclear division (GO:0045839)	38	9	2.85	+	3.15	1.64E-03	4.58E-02
+endosome organization (GO:0007032)	93	22	6.98	+	3.15	1.06E-06	8.71E-05
+spindle assembly (GO:0051225)	93	22	6.98	+	3.15	1.06E-06	8.66E-05
+mitochondrial gene expression (GO:0140053)	148	35	11.11	+	3.15	7.90E-10	1.18E-07
+mitochondrial transmembrane transport (GO:1990542)	51	12	3.83	+	3.13	3.11E-04	1.17E-02
+pyrimidine-containing compound biosynthetic process (GO:0072528)	47	11	3.53	+	3.12	5.76E-04	1.93E-02
+cellular response to type I interferon (GO:0071357)	82	19	6.16	+	3.09	7.85E-06	4.98E-04
+mitotic G2/M transition checkpoint (GO:0044818)	52	12	3.90	+	3.07	3.77E-04	1.37E-02
+regulation of spindle organization (GO:0090224)	48	11	3.60	+	3.05	6.97E-04	2.28E-02
+spliceosomal snRNP assembly (GO:0000387)	70	16	5.26	+	3.04	4.80E-05	2.51E-03
+ribonucleoside diphosphate metabolic process (GO:0009185)	70	16	5.26	+	3.04	4.80E-05	2.50E-03
+positive regulation of mitotic cell cycle (GO:0045931)	105	24	7.88	+	3.04	6.85E-07	5.90E-05
+G1/S transition of mitotic cell cycle (GO:0000082)	57	13	4.28	+	3.04	2.47E-04	9.64E-03
+regulation of mitotic spindle organization (GO:0060236)	44	10	3.30	+	3.03	1.29E-03	3.79E-02
+mitochondrial transport (GO:0006839)	75	17	5.63	+	3.02	3.16E-05	1.73E-03
+mitophagy (GO:0000423)	53	12	3.98	+	3.02	4.54E-04	1.57E-02
+regulation of mitotic nuclear division (GO:0007088)	120	27	9.01	+	3.00	1.98E-07	1.99E-05
+pyrimidine nucleotide metabolic process (GO:0006220)	58	13	4.35	+	2.99	2.96E-04	1.13E-02
+mitotic DNA damage checkpoint signaling (GO:0044773)	63	14	4.73	+	2.96	1.93E-04	7.92E-03
+cytochrome complex assembly (GO:0017004)	45	10	3.38	+	2.96	1.55E-03	4.42E-02
+pigment metabolic process (GO:0042440)	63	14	4.73	+	2.96	1.93E-04	7.89E-03
+cellular detoxification (GO:1990748)	113	25	8.48	+	2.95	7.77E-07	6.60E-05
+cell cycle G1/S phase transition (GO:0044843)	59	13	4.43	+	2.94	3.54E-04	1.31E-02
+mitotic cell cycle phase transition (GO:0044772)	109	24	8.18	+	2.93	1.41E-06	1.11E-04
+purine nucleoside monophosphate metabolic process (GO:0009126)	46	10	3.45	+	2.90	1.85E-03	4.98E-02
+cellular response to heat (GO:0034605)	46	10	3.45	+	2.90	1.85E-03	4.97E-02
+regulation of G1/S transition of mitotic cell cycle (GO:2000045)	148	32	11.11	+	2.88	4.16E-08	4.65E-06
+purine ribonucleotide metabolic process (GO:0009150)	274	59	20.57	+	2.87	1.11E-13	2.39E-11
+regulation of mitotic cell cycle phase transition (GO:1901990)	316	68	23.72	+	2.87	1.51E-15	4.23E-13
+protein localization to mitochondrion (GO:0070585)	70	15	5.26	+	2.85	1.78E-04	7.40E-03
+negative regulation of TORC1 signaling (GO:1904262)	56	12	4.20	+	2.85	7.72E-04	2.48E-02
+regulation of G2/M transition of mitotic cell cycle (GO:0010389)	94	20	7.06	+	2.83	1.78E-05	1.03E-03
+response to type I interferon (GO:0034340)	90	19	6.76	+	2.81	3.21E-05	1.75E-03
+mitochondrial membrane organization (GO:0007006)	57	12	4.28	+	2.80	9.11E-04	2.85E-02
+ribose phosphate metabolic process (GO:0019693)	302	63	22.67	+	2.78	7.56E-14	1.68E-11
+neural nucleus development (GO:0048857)	53	11	3.98	+	2.76	1.66E-03	4.63E-02
+mitotic cell cycle checkpoint signaling (GO:0007093)	111	23	8.33	+	2.76	6.87E-06	4.52E-04
+regulation of sister chromatid segregation (GO:0033045)	116	24	8.71	+	2.76	4.49E-06	3.14E-04
+cell cycle phase transition (GO:0044770)	121	25	9.08	+	2.75	2.94E-06	2.17E-04
+mitotic DNA integrity checkpoint signaling (GO:0044774)	68	14	5.10	+	2.74	4.48E-04	1.56E-02
+autophagy of mitochondrion (GO:0000422)	68	14	5.10	+	2.74	4.48E-04	1.55E-02
+purine ribonucleotide catabolic process (GO:0009154)	73	15	5.48	+	2.74	2.90E-04	1.11E-02
+nucleotide metabolic process (GO:0009117)	401	82	30.10	+	2.72	4.30E-17	1.52E-14
+ribonucleotide metabolic process (GO:0009259)	295	60	22.15	+	2.71	9.41E-13	1.75E-10
+negative regulation of G2/M transition of mitotic cell cycle (GO:0010972)	69	14	5.18	+	2.70	5.23E-04	1.78E-02
+regulation of metaphase/anaphase transition of cell cycle (GO:1902099)	104	21	7.81	+	2.69	2.57E-05	1.45E-03
+organophosphate biosynthetic process (GO:0090407)	525	106	39.41	+	2.69	2.51E-21	1.92E-18
+purine nucleotide metabolic process (GO:0006163)	347	70	26.05	+	2.69	1.81E-14	4.31E-12
+cellular response to toxic substance (GO:0097237)	124	25	9.31	+	2.69	4.67E-06	3.23E-04
+spindle organization (GO:0007051)	159	32	11.94	+	2.68	2.40E-07	2.36E-05
+fatty acid biosynthetic process (GO:0006633)	110	22	8.26	+	2.66	1.95E-05	1.11E-03
+regulation of nuclear division (GO:0051783)	135	27	10.13	+	2.66	2.32E-06	1.74E-04
+homeostasis of number of cells (GO:0048872)	170	34	12.76	+	2.66	1.20E-07	1.25E-05
+positive regulation of viral process (GO:0048524)	60	12	4.50	+	2.66	1.46E-03	4.21E-02
+mitotic cytokinesis (GO:0000281)	90	18	6.76	+	2.66	1.08E-04	4.84E-03
+negative regulation of mitotic cell cycle phase transition (GO:1901991)	146	29	10.96	+	2.65	1.15E-06	9.33E-05
+regulation of mitotic metaphase/anaphase transition (GO:0030071)	101	20	7.58	+	2.64	5.31E-05	2.69E-03
+mitotic nuclear division (GO:0140014)	162	32	12.16	+	2.63	3.74E-07	3.44E-05
+response to heat (GO:0009408)	76	15	5.71	+	2.63	4.58E-04	1.58E-02
+negative regulation of cell cycle G2/M phase transition (GO:1902750)	71	14	5.33	+	2.63	7.08E-04	2.30E-02
+regulation of DNA replication (GO:0006275)	122	24	9.16	+	2.62	1.11E-05	6.79E-04
+regulation of TORC1 signaling (GO:1903432)	112	22	8.41	+	2.62	2.61E-05	1.47E-03
+cell cycle checkpoint signaling (GO:0000075)	148	29	11.11	+	2.61	1.54E-06	1.21E-04
+acyl-CoA metabolic process (GO:0006637)	92	18	6.91	+	2.61	1.45E-04	6.20E-03
+transition metal ion transport (GO:0000041)	87	17	6.53	+	2.60	2.23E-04	8.90E-03
+nucleoside phosphate metabolic process (GO:0006753)	544	105	40.84	+	2.57	1.30E-19	8.11E-17
+microtubule cytoskeleton organization involved in mitosis (GO:1902850)	130	25	9.76	+	2.56	1.12E-05	6.77E-04
+DNA integrity checkpoint signaling (GO:0031570)	104	20	7.81	+	2.56	8.18E-05	3.84E-03
+mitotic spindle organization (GO:0007052)	99	19	7.43	+	2.56	1.25E-04	5.48E-03
+purine-containing compound metabolic process (GO:0072521)	481	92	36.11	+	2.55	7.80E-17	2.68E-14
+positive regulation of proteolysis (GO:0045862)	68	13	5.10	+	2.55	1.46E-03	4.22E-02
+regulation of cell cycle G1/S phase transition (GO:1902806)	173	33	12.99	+	2.54	5.73E-07	5.06E-05
+protein folding (GO:0006457)	217	41	16.29	+	2.52	3.40E-08	3.86E-06
+DNA replication (GO:0006260)	207	39	15.54	+	2.51	7.88E-08	8.54E-06
+chromosome segregation (GO:0007059)	298	56	22.37	+	2.50	2.04E-10	3.12E-08
+nucleobase-containing small molecule metabolic process (GO:0055086)	575	108	43.17	+	2.50	3.36E-19	1.78E-16
+regulation of cell cycle G2/M phase transition (GO:1902749)	107	20	8.03	+	2.49	1.23E-04	5.42E-03
+nucleotide catabolic process (GO:0009166)	107	20	8.03	+	2.49	1.23E-04	5.41E-03
+DNA damage checkpoint signaling (GO:0000077)	91	17	6.83	+	2.49	3.90E-04	1.41E-02
+negative regulation of mitotic cell cycle (GO:0045930)	189	35	14.19	+	2.47	5.52E-07	4.90E-05
+mitotic cell cycle (GO:0000278)	541	100	40.61	+	2.46	3.39E-17	1.23E-14
+nicotinamide nucleotide metabolic process (GO:0046496)	103	19	7.73	+	2.46	2.16E-04	8.65E-03
+detoxification (GO:0098754)	152	28	11.41	+	2.45	8.05E-06	5.08E-04
+regulation of protein ubiquitination (GO:0031396)	169	31	12.69	+	2.44	4.72E-06	3.25E-04
+purine nucleotide catabolic process (GO:0006195)	82	15	6.16	+	2.44	1.05E-03	3.22E-02
+ribonucleotide catabolic process (GO:0009261)	82	15	6.16	+	2.44	1.05E-03	3.22E-02
+mitotic cell cycle process (GO:1903047)	469	85	35.21	+	2.41	2.25E-14	5.25E-12
+small molecule biosynthetic process (GO:0044283)	410	74	30.78	+	2.40	1.52E-12	2.75E-10
+regulation of mitotic cell cycle (GO:0007346)	460	83	34.53	+	2.40	5.73E-14	1.29E-11
+regulation of cell cycle phase transition (GO:1901987)	427	77	32.06	+	2.40	5.22E-13	1.03E-10
+negative regulation of protein catabolic process (GO:0042177)	122	22	9.16	+	2.40	1.01E-04	4.55E-03
+regulation of chromosome segregation (GO:0051983)	139	25	10.44	+	2.40	5.54E-05	2.78E-03
+regulation of protein catabolic process (GO:0042176)	398	71	29.88	+	2.38	6.92E-12	1.16E-09
+sister chromatid segregation (GO:0000819)	146	26	10.96	+	2.37	4.17E-05	2.21E-03
+centrosome cycle (GO:0007098)	96	17	7.21	+	2.36	7.40E-04	2.40E-02
+regulation of mitochondrion organization (GO:0010821)	113	20	8.48	+	2.36	4.10E-04	1.48E-02
+regulation of proteasomal protein catabolic process (GO:0061136)	215	38	16.14	+	2.35	6.72E-07	5.82E-05
+mitotic sister chromatid segregation (GO:0000070)	142	25	10.66	+	2.35	6.77E-05	3.28E-03
+negative regulation of cell cycle phase transition (GO:1901988)	206	36	15.47	+	2.33	1.71E-06	1.32E-04
+regulation of viral life cycle (GO:1903900)	110	19	8.26	+	2.30	6.96E-04	2.28E-02
+nucleoside phosphate catabolic process (GO:1901292)	128	22	9.61	+	2.29	2.52E-04	9.78E-03
+mitochondrial respiratory chain complex assembly (GO:0033108)	99	17	7.43	+	2.29	1.49E-03	4.28E-02
+biological process involved in symbiotic interaction (GO:0044403)	111	19	8.33	+	2.28	7.46E-04	2.40E-02
+response to oxidative stress (GO:0006979)	361	61	27.10	+	2.25	1.95E-09	2.65E-07
+regulation of lipid localization (GO:1905952)	148	25	11.11	+	2.25	1.15E-04	5.10E-03
+response to toxic substance (GO:0009636)	232	39	17.42	+	2.24	1.89E-06	1.46E-04
+signal transduction in response to DNA damage (GO:0042770)	137	23	10.28	+	2.24	2.38E-04	9.39E-03
+regulation of proteolysis (GO:0030162)	143	24	10.74	+	2.24	1.74E-04	7.31E-03
+negative regulation of cell cycle process (GO:0010948)	251	42	18.84	+	2.23	8.14E-07	6.87E-05
+monocarboxylic acid biosynthetic process (GO:0072330)	156	26	11.71	+	2.22	1.03E-04	4.63E-03
+regulation of lipid transport (GO:0032368)	127	21	9.53	+	2.20	5.40E-04	1.83E-02
+protein-RNA complex assembly (GO:0022618)	218	36	16.37	+	2.20	6.88E-06	4.51E-04
+carbohydrate derivative catabolic process (GO:1901136)	200	33	15.01	+	2.20	1.77E-05	1.03E-03
+DNA-templated DNA replication (GO:0006261)	146	24	10.96	+	2.19	3.61E-04	1.33E-02
+cytoskeleton-dependent cytokinesis (GO:0061640)	116	19	8.71	+	2.18	1.12E-03	3.37E-02
+pyridine-containing compound metabolic process (GO:0072524)	116	19	8.71	+	2.18	1.12E-03	3.36E-02
+cell cycle (GO:0007049)	893	146	67.04	+	2.18	1.34E-19	8.01E-17
+regulation of TOR signaling (GO:0032006)	166	27	12.46	+	2.17	1.44E-04	6.17E-03
+viral life cycle (GO:0019058)	136	22	10.21	+	2.15	7.87E-04	2.52E-02
+regulation of protein modification by small protein conjugation or removal (GO:1903320)	211	34	15.84	+	2.15	2.97E-05	1.63E-03
+cytokinesis (GO:0000910)	118	19	8.86	+	2.14	1.34E-03	3.91E-02
+positive regulation of cell cycle process (GO:0090068)	236	38	17.72	+	2.14	8.23E-06	5.17E-04
+regulation of viral process (GO:0050792)	131	21	9.83	+	2.14	1.16E-03	3.47E-02
+response to topologically incorrect protein (GO:0035966)	119	19	8.93	+	2.13	1.46E-03	4.22E-02
+chromosome organization (GO:0051276)	389	62	29.20	+	2.12	1.53E-08	1.82E-06
+organophosphate metabolic process (GO:0019637)	914	145	68.62	+	2.11	2.66E-18	1.22E-15
+protein-RNA complex organization (GO:0071826)	227	36	17.04	+	2.11	1.91E-05	1.10E-03
+alcohol metabolic process (GO:0006066)	259	41	19.44	+	2.11	7.00E-06	4.57E-04
+steroid metabolic process (GO:0008202)	203	32	15.24	+	2.10	6.97E-05	3.37E-03
+regulation of post-translational protein modification (GO:1901873)	216	34	16.22	+	2.10	3.86E-05	2.08E-03
+positive regulation of intracellular transport (GO:0032388)	140	22	10.51	+	2.09	9.63E-04	2.99E-02
+cell division (GO:0051301)	179	28	13.44	+	2.08	2.65E-04	1.03E-02
+nuclear division (GO:0000280)	295	46	22.15	+	2.08	1.99E-06	1.51E-04
+phosphorus metabolic process (GO:0006793)	950	148	71.32	+	2.08	6.50E-18	2.63E-15
+nuclear chromosome segregation (GO:0098813)	213	33	15.99	+	2.06	6.50E-05	3.17E-03
+negative regulation of cell cycle (GO:0045786)	323	50	24.25	+	2.06	1.02E-06	8.37E-05
+myeloid cell differentiation (GO:0030099)	220	34	16.52	+	2.06	5.12E-05	2.61E-03
+intrinsic apoptotic signaling pathway (GO:0097193)	149	23	11.19	+	2.06	8.53E-04	2.70E-02
+cell cycle process (GO:0022402)	819	126	61.48	+	2.05	6.28E-15	1.60E-12
+mitochondrion organization (GO:0007005)	288	44	21.62	+	2.04	7.33E-06	4.74E-04
+regulation of cell cycle process (GO:0010564)	702	107	52.70	+	2.03	1.67E-12	2.95E-10
+cellular response to oxygen levels (GO:0071453)	145	22	10.89	+	2.02	1.35E-03	3.96E-02
+negative regulation of catalytic activity (GO:0043086)	145	22	10.89	+	2.02	1.35E-03	3.95E-02
+protein biosynthetic process (GO:0160307)	384	58	28.83	+	2.01	3.72E-07	3.51E-05
+translation (GO:0006412)	384	58	28.83	+	2.01	3.72E-07	3.48E-05
+membraneless organelle assembly (GO:0140694)	345	52	25.90	+	2.01	1.40E-06	1.11E-04
+RNA splicing, via transesterification reactions (GO:0000375)	266	40	19.97	+	2.00	2.90E-05	1.61E-03
+regulation of intrinsic apoptotic signaling pathway (GO:2001242)	153	23	11.49	+	2.00	1.64E-03	4.59E-02
+regulation of protein stability (GO:0031647)	323	48	24.25	+	1.98	5.42E-06	3.66E-04
+autophagy (GO:0006914)	256	38	19.22	+	1.98	5.97E-05	2.97E-03
+process utilizing autophagic mechanism (GO:0061919)	256	38	19.22	+	1.98	5.97E-05	2.96E-03
+carbohydrate derivative biosynthetic process (GO:1901137)	539	80	40.46	+	1.98	3.82E-09	5.10E-07
+negative regulation of molecular function (GO:0044092)	217	32	16.29	+	1.96	2.28E-04	9.08E-03
+organelle fission (GO:0048285)	319	47	23.95	+	1.96	8.24E-06	5.16E-04
+endomembrane system organization (GO:0010256)	510	75	38.29	+	1.96	1.89E-08	2.20E-06
+phospholipid biosynthetic process (GO:0008654)	212	31	15.92	+	1.95	3.29E-04	1.22E-02
+cellular response to starvation (GO:0009267)	171	25	12.84	+	1.95	1.18E-03	3.51E-02
+protein localization to organelle (GO:0033365)	651	95	48.87	+	1.94	3.15E-10	4.76E-08
+mRNA splicing, via spliceosome (GO:0000398)	261	38	19.59	+	1.94	7.69E-05	3.66E-03
+RNA splicing, via transesterification reactions with bulged adenosine as nucleophile (GO:0000377)	261	38	19.59	+	1.94	7.69E-05	3.65E-03
+protein maturation (GO:0051604)	551	79	41.37	+	1.91	2.51E-08	2.90E-06
+organophosphate catabolic process (GO:0046434)	184	26	13.81	+	1.88	1.71E-03	4.74E-02
+multicellular organismal-level homeostasis (GO:0048871)	462	65	34.68	+	1.87	9.96E-07	8.26E-05
+lipid biosynthetic process (GO:0008610)	521	73	39.11	+	1.87	2.02E-07	2.02E-05
+meiotic cell cycle (GO:0051321)	207	29	15.54	+	1.87	1.22E-03	3.61E-02
+small molecule metabolic process (GO:0044281)	1386	194	104.05	+	1.86	6.60E-18	2.59E-15
+vesicle organization (GO:0016050)	329	46	24.70	+	1.86	4.76E-05	2.50E-03
+positive regulation of protein catabolic process (GO:0045732)	215	30	16.14	+	1.86	9.74E-04	3.01E-02
+membrane organization (GO:0061024)	674	94	50.60	+	1.86	4.37E-09	5.73E-07
+RNA splicing (GO:0008380)	309	43	23.20	+	1.85	7.74E-05	3.66E-03
+positive regulation of cell cycle (GO:0045787)	295	41	22.15	+	1.85	1.27E-04	5.53E-03
+proteasome-mediated ubiquitin-dependent protein catabolic process (GO:0043161)	426	59	31.98	+	1.84	6.18E-06	4.13E-04
+regulation of transferase activity (GO:0051338)	283	39	21.25	+	1.84	2.31E-04	9.14E-03
+regulation of intracellular transport (GO:0032386)	254	35	19.07	+	1.84	4.47E-04	1.56E-02
+regulation of chromosome organization (GO:0033044)	247	34	18.54	+	1.83	5.74E-04	1.93E-02
+macroautophagy (GO:0016236)	218	30	16.37	+	1.83	1.12E-03	3.37E-02
+intracellular monoatomic ion homeostasis (GO:0006873)	415	57	31.16	+	1.83	1.15E-05	6.93E-04
+regulation of cell cycle (GO:0051726)	1003	136	75.30	+	1.81	8.54E-12	1.42E-09
+endosomal transport (GO:0016197)	281	38	21.10	+	1.80	3.68E-04	1.35E-02
+regulation of protein metabolic process (GO:0051246)	1414	189	106.15	+	1.78	2.06E-15	5.56E-13
+regulation of DNA metabolic process (GO:0051052)	479	64	35.96	+	1.78	6.21E-06	4.13E-04
+fatty acid metabolic process (GO:0006631)	285	38	21.40	+	1.78	5.85E-04	1.96E-02
+protein-containing complex assembly (GO:0065003)	1282	170	96.24	+	1.77	1.22E-13	2.59E-11
+nucleobase-containing compound biosynthetic process (GO:0034654)	1614	213	121.17	+	1.76	9.54E-17	3.20E-14
+negative regulation of protein metabolic process (GO:0051248)	523	69	39.26	+	1.76	4.50E-06	3.13E-04
+monocarboxylic acid metabolic process (GO:0032787)	441	58	33.11	+	1.75	3.22E-05	1.75E-03
+carbohydrate derivative metabolic process (GO:1901135)	858	112	64.41	+	1.74	6.36E-09	8.26E-07
+sulfur compound metabolic process (GO:0006790)	253	33	18.99	+	1.74	1.69E-03	4.68E-02
+ubiquitin-dependent protein catabolic process (GO:0006511)	591	77	44.37	+	1.74	2.33E-06	1.74E-04
+intracellular monoatomic cation homeostasis (GO:0030003)	407	53	30.55	+	1.73	8.39E-05	3.91E-03
+modification-dependent protein catabolic process (GO:0019941)	600	78	45.04	+	1.73	1.89E-06	1.45E-04
+DNA metabolic process (GO:0006259)	670	87	50.30	+	1.73	4.65E-07	4.15E-05
+phospholipid metabolic process (GO:0006644)	325	42	24.40	+	1.72	5.98E-04	1.99E-02
+modification-dependent macromolecule catabolic process (GO:0043632)	606	78	45.49	+	1.71	3.12E-06	2.28E-04
+DNA damage response (GO:0006974)	733	94	55.03	+	1.71	3.11E-07	2.98E-05
+inorganic ion homeostasis (GO:0098771)	398	51	29.88	+	1.71	1.62E-04	6.84E-03
+regulation of catabolic process (GO:0009894)	1039	133	78.00	+	1.71	1.06E-09	1.54E-07
+biosynthetic process (GO:0009058)	3651	466	274.09	+	1.70	1.48E-35	1.02E-31
+protein-containing complex organization (GO:0043933)	1432	182	107.50	+	1.69	9.48E-13	1.74E-10
+nucleobase-containing compound metabolic process (GO:0006139)	2543	320	190.91	+	1.68	4.33E-22	3.50E-19
+nucleobase-containing compound catabolic process (GO:0034655)	367	46	27.55	+	1.67	6.11E-04	2.02E-02
+DNA repair (GO:0006281)	431	54	32.36	+	1.67	1.98E-04	7.99E-03
+carboxylic acid metabolic process (GO:0019752)	696	87	52.25	+	1.67	2.37E-06	1.76E-04
+regulation of autophagy (GO:0010506)	362	45	27.18	+	1.66	8.21E-04	2.61E-02
+proteasomal protein catabolic process (GO:0010498)	508	63	38.14	+	1.65	7.85E-05	3.70E-03
+ribonucleoprotein complex biogenesis (GO:0022613)	444	55	33.33	+	1.65	2.43E-04	9.53E-03
+protein catabolic process (GO:0030163)	800	99	60.06	+	1.65	7.04E-07	6.02E-05
+monoatomic ion homeostasis (GO:0050801)	469	58	35.21	+	1.65	1.75E-04	7.32E-03
+oxoacid metabolic process (GO:0043436)	715	88	53.68	+	1.64	4.48E-06	3.15E-04
+response to radiation (GO:0009314)	350	43	26.28	+	1.64	1.40E-03	4.06E-02
+cell death (GO:0008219)	596	73	44.74	+	1.63	3.56E-05	1.92E-03
+cellular response to stress (GO:0033554)	1504	183	112.91	+	1.62	2.90E-11	4.59E-09
+regulation of cellular localization (GO:0060341)	506	61	37.99	+	1.61	2.23E-04	8.92E-03
+monoatomic cation homeostasis (GO:0055080)	457	55	34.31	+	1.60	5.86E-04	1.95E-02
+programmed cell death (GO:0012501)	590	71	44.29	+	1.60	9.11E-05	4.18E-03
+response to nutrient levels (GO:0031667)	459	55	34.46	+	1.60	6.06E-04	2.00E-02
+gene expression (GO:0010467)	2273	272	170.64	+	1.59	1.30E-15	3.72E-13
+intracellular chemical homeostasis (GO:0055082)	545	65	40.91	+	1.59	1.94E-04	7.89E-03
+positive regulation of programmed cell death (GO:0043068)	470	56	35.28	+	1.59	7.00E-04	2.28E-02
+macromolecule catabolic process (GO:0009057)	1079	127	81.00	+	1.57	2.92E-07	2.85E-05
+homeostatic process (GO:0042592)	1252	147	93.99	+	1.56	3.63E-08	4.09E-06
+positive regulation of protein metabolic process (GO:0051247)	751	88	56.38	+	1.56	2.85E-05	1.59E-03
+monoatomic cation transmembrane transport (GO:0098655)	687	80	51.58	+	1.55	8.65E-05	3.98E-03
+intracellular protein localization (GO:0008104)	1392	162	104.50	+	1.55	1.42E-08	1.70E-06
+regulation of catalytic activity (GO:0050790)	507	59	38.06	+	1.55	8.12E-04	2.59E-02
+regulation of protein modification process (GO:0031399)	602	70	45.19	+	1.55	2.79E-04	1.08E-02
+apoptotic process (GO:0006915)	546	63	40.99	+	1.54	6.86E-04	2.26E-02
+monoatomic cation transport (GO:0006812)	782	90	58.71	+	1.53	5.43E-05	2.74E-03
+organelle organization (GO:0006996)	2872	330	215.61	+	1.53	1.47E-16	4.71E-14
+intracellular transport (GO:0046907)	1175	135	88.21	+	1.53	6.08E-07	5.30E-05
+cellular homeostasis (GO:0019725)	636	73	47.75	+	1.53	3.02E-04	1.14E-02
+macromolecule biosynthetic process (GO:0009059)	2655	304	199.32	+	1.53	5.40E-15	1.43E-12
+regulation of molecular function (GO:0065009)	682	77	51.20	+	1.50	3.62E-04	1.33E-02
+positive regulation of catabolic process (GO:0009896)	532	60	39.94	+	1.50	1.48E-03	4.25E-02
+establishment of localization in cell (GO:0051649)	1447	163	108.63	+	1.50	1.14E-07	1.19E-05
+macromolecule localization (GO:0033036)	1806	202	135.58	+	1.49	4.31E-09	5.70E-07
+catabolic process (GO:0009056)	1961	219	147.22	+	1.49	9.81E-10	1.44E-07
+regulation of protein localization (GO:0032880)	824	92	61.86	+	1.49	1.14E-04	5.05E-03
+cellular localization (GO:0051641)	1770	197	132.88	+	1.48	9.87E-09	1.21E-06
+metabolic process (GO:0008152)	7080	788	531.52	+	1.48	4.67E-44	6.43E-40
+nucleic acid metabolic process (GO:0090304)	2005	222	150.52	+	1.47	1.46E-09	2.02E-07
+regulation of organelle organization (GO:0033043)	1111	123	83.41	+	1.47	1.06E-05	6.51E-04
+cellular component assembly (GO:0022607)	2544	280	190.99	+	1.47	1.16E-11	1.90E-09
+chemical homeostasis (GO:0048878)	836	92	62.76	+	1.47	2.14E-04	8.61E-03
+lipid metabolic process (GO:0006629)	1044	114	78.38	+	1.45	4.99E-05	2.57E-03
+organelle assembly (GO:0070925)	847	92	63.59	+	1.45	3.10E-04	1.17E-02
+cellular component biogenesis (GO:0044085)	2762	299	207.35	+	1.44	1.19E-11	1.93E-09
+regulation of programmed cell death (GO:0043067)	1325	143	99.47	+	1.44	9.10E-06	5.64E-04
+primary metabolic process (GO:0044238)	6368	686	478.06	+	1.43	6.80E-31	1.17E-27
+nucleic acid biosynthetic process (GO:0141187)	1329	143	99.77	+	1.43	9.50E-06	5.86E-04
+response to abiotic stimulus (GO:0009628)	941	101	70.64	+	1.43	2.90E-04	1.11E-02
+positive regulation of transport (GO:0051050)	803	86	60.28	+	1.43	7.88E-04	2.52E-02
+intercellular transport (GO:0010496)	758	81	56.91	+	1.42	1.20E-03	3.55E-02
+monoatomic ion transport (GO:0006811)	918	98	68.92	+	1.42	4.04E-04	1.46E-02
+establishment of protein localization (GO:0045184)	853	90	64.04	+	1.41	1.10E-03	3.34E-02
+monoatomic ion transmembrane transport (GO:0034220)	835	88	62.69	+	1.40	1.24E-03	3.65E-02
+negative regulation of programmed cell death (GO:0043069)	788	83	59.16	+	1.40	1.85E-03	4.98E-02
+localization (GO:0051179)	4111	430	308.62	+	1.39	1.01E-14	2.54E-12
+RNA biosynthetic process (GO:0032774)	1248	129	93.69	+	1.38	1.95E-04	7.93E-03
+RNA metabolic process (GO:0016070)	1433	148	107.58	+	1.38	5.98E-05	2.95E-03
+establishment of localization (GO:0051234)	3540	360	265.76	+	1.35	1.97E-10	3.04E-08
+cytoskeleton organization (GO:0007010)	1200	122	90.09	+	1.35	5.56E-04	1.87E-02
+regulation of apoptotic process (GO:0042981)	1270	129	95.34	+	1.35	4.19E-04	1.50E-02
+positive regulation of gene expression (GO:0010628)	1091	110	81.90	+	1.34	1.40E-03	4.07E-02
+protein metabolic process (GO:0019538)	3179	320	238.66	+	1.34	1.03E-08	1.25E-06
+macromolecule metabolic process (GO:0043170)	5037	506	378.14	+	1.34	2.42E-14	5.55E-12
+regulation of localization (GO:0032879)	1816	182	136.33	+	1.33	3.95E-05	2.11E-03
+transport (GO:0006810)	3333	334	250.22	+	1.33	6.76E-09	8.69E-07
+response to stress (GO:0006950)	3035	302	227.85	+	1.33	8.98E-08	9.66E-06
+cellular component organization (GO:0016043)	5312	518	398.79	+	1.30	2.06E-12	3.59E-10
+cellular component organization or biogenesis (GO:0071840)	5509	537	413.58	+	1.30	6.46E-13	1.23E-10
+regulation of transport (GO:0051049)	1468	142	110.21	+	1.29	1.68E-03	4.67E-02
+positive regulation of metabolic process (GO:0009893)	3288	317	246.84	+	1.28	8.74E-07	7.33E-05
+positive regulation of macromolecule metabolic process (GO:0010604)	3014	285	226.27	+	1.26	1.94E-05	1.11E-03
+regulation of cellular component organization (GO:0051128)	2396	225	179.87	+	1.25	2.81E-04	1.08E-02
+regulation of metabolic process (GO:0019222)	5975	547	448.56	+	1.22	1.77E-08	2.08E-06
+positive regulation of biological process (GO:0048518)	5884	537	441.73	+	1.22	4.21E-08	4.67E-06
+positive regulation of cellular process (GO:0048522)	5510	502	413.65	+	1.21	2.27E-07	2.25E-05
+negative regulation of cellular process (GO:0048523)	4787	431	359.37	+	1.20	1.14E-05	6.90E-04
+negative regulation of biological process (GO:0048519)	5043	454	378.59	+	1.20	5.22E-06	3.55E-04
+regulation of macromolecule metabolic process (GO:0060255)	5492	492	412.30	+	1.19	3.00E-06	2.21E-04
+cellular process (GO:0009987)	14937	1319	1121.36	+	1.18	3.11E-35	1.43E-31
+regulation of primary metabolic process (GO:0080090)	4988	440	374.46	+	1.18	6.76E-05	3.29E-03
+biological_process (GO:0008150)	17477	1460	1312.05	+	1.11	4.10E-34	1.41E-30
+multicellular organismal process (GO:0032501)	5240	341	393.38	-	.87	1.42E-03	4.12E-02
+signal transduction (GO:0007165)	4509	281	338.50	-	.83	2.05E-04	8.28E-03
+signaling (GO:0023052)	4806	299	360.80	-	.83	9.18E-05	4.20E-03
+cell communication (GO:0007154)	4847	301	363.88	-	.83	7.42E-05	3.54E-03
+anatomical structure morphogenesis (GO:0009653)	1551	86	116.44	-	.74	1.86E-03	4.98E-02
+cell surface receptor signaling pathway (GO:0007166)	1804	100	135.43	-	.74	7.41E-04	2.40E-02
+system process (GO:0003008)	1798	88	134.98	-	.65	4.17E-06	2.99E-04
+cytokine-mediated signaling pathway (GO:0019221)	391	14	29.35	-	.48	1.80E-03	4.89E-02
+nervous system process (GO:0050877)	1159	41	87.01	-	.47	1.05E-08	1.27E-06
+G protein-coupled receptor signaling pathway (GO:0007186)	1242	36	93.24	-	.39	1.54E-12	2.76E-10
+Unclassified (UNCLASSIFIED)	3103	85	232.95	-	.36	4.10E-34	1.13E-30
+sensory perception (GO:0007600)	847	17	63.59	-	.27	8.07E-13	1.52E-10
+detection of stimulus (GO:0051606)	656	10	49.25	-	.20	3.12E-12	5.36E-10
+homophilic cell-cell adhesion (GO:0007156)	176	2	13.21	-	.15	2.45E-04	9.61E-03
+detection of chemical stimulus (GO:0009593)	518	5	38.89	-	.13	4.35E-12	7.39E-10
+sensory perception of smell (GO:0007608)	456	4	34.23	-	.12	3.50E-11	5.47E-09
+sensory perception of chemical stimulus (GO:0007606)	533	4	40.01	-	.10	1.76E-13	3.55E-11
+detection of stimulus involved in sensory perception (GO:0050906)	541	4	40.61	-	.10	7.91E-14	1.73E-11
+detection of chemical stimulus involved in sensory perception of smell (GO:0050911)	437	3	32.81	-	.09	2.00E-11	3.20E-09
+detection of chemical stimulus involved in sensory perception (GO:0050907)	484	3	36.34	-	.08	6.17E-13	1.20E-10
+calcium ion transmembrane import into cytosol (GO:0097553)	89	0	6.68	-	 < 0.01	1.83E-03	4.94E-02
+axoneme assembly (GO:0035082)	93	0	6.98	-	 < 0.01	1.20E-03	3.54E-02

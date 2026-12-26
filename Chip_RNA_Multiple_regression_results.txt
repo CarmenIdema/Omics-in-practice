@@ -1,0 +1,23 @@
+
+Call:
+lm(formula = logExpr ~ TCF12 + H3K27ac + H3K4me3 + H3K27me3, 
+    data = data)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-2.0901 -0.9061 -0.9061 -0.4910 14.7156 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  9.061e-01  7.656e-03 118.352  < 2e-16 ***
+TCF12       -7.327e-05  3.596e-05  -2.038   0.0416 *  
+H3K27ac     -1.855e-02  4.426e-03  -4.191 2.78e-05 ***
+H3K4me3      6.697e-03  6.317e-03   1.060   0.2891    
+H3K27me3     1.394e-01  1.174e-01   1.188   0.2347    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 2.021 on 78894 degrees of freedom
+Multiple R-squared:  0.0004959,	Adjusted R-squared:  0.0004452 
+F-statistic: 9.785 on 4 and 78894 DF,  p-value: 6.543e-08
+

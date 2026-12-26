@@ -1,0 +1,152 @@
+
+
+
+
+
+Analysis Type:	PANTHER Overrepresentation Test (Released 20240807)
+Annotation Version and Release Date:	GO Ontology database DOI:   Released 2026-04-28
+Analyzed List:	upload_1 (Homo sapiens)
+Reference List:	protein_background.txt (Homo sapiens)
+Test Type:	FISHER
+Correction:	FDR
+GO biological process complete	protein_background.txt - REFLIST (8846)	upload_1 (2425)	upload_1 (expected)	upload_1 (over/under)	upload_1 (fold Enrichment)	upload_1 (raw P-value)	upload_1 (FDR)
+negative regulation of interferon-beta production (GO:0032688)	6	6	1.64	+	3.65	4.23E-04	3.81E-02
+regulation of T-helper 17 cell lineage commitment (GO:2000328)	6	6	1.64	+	3.65	4.23E-04	3.78E-02
+protein localization to nucleolus (GO:1902570)	11	9	3.02	+	2.98	2.71E-04	2.67E-02
+maturation of SSU-rRNA (GO:0030490)	68	55	18.64	+	2.95	4.50E-20	5.15E-17
+maturation of SSU-rRNA from tricistronic rRNA transcript (SSU-rRNA, 5.8S rRNA, LSU-rRNA) (GO:0000462)	29	23	7.95	+	2.89	8.52E-09	2.22E-06
+positive regulation of ERBB signaling pathway (GO:1901186)	18	14	4.93	+	2.84	1.25E-05	1.78E-03
+regulation of collagen biosynthetic process (GO:0032965)	13	10	3.56	+	2.81	2.88E-04	2.82E-02
+ribosomal small subunit biogenesis (GO:0042274)	105	80	28.78	+	2.78	1.89E-25	1.08E-21
+positive regulation of epidermal growth factor receptor signaling pathway (GO:0045742)	16	12	4.39	+	2.74	1.01E-04	1.18E-02
+regulation of collagen metabolic process (GO:0010712)	16	12	4.39	+	2.74	1.01E-04	1.17E-02
+positive regulation of transcription by RNA polymerase I (GO:0045943)	27	19	7.40	+	2.57	4.05E-06	6.63E-04
+regulation of nucleotide-excision repair (GO:2000819)	27	18	7.40	+	2.43	2.35E-05	3.13E-03
+regulation of rRNA processing (GO:2000232)	18	12	4.93	+	2.43	5.79E-04	4.77E-02
+intrinsic apoptotic signaling pathway in response to endoplasmic reticulum stress (GO:0070059)	23	15	6.31	+	2.38	1.68E-04	1.81E-02
+ER-nucleus signaling pathway (GO:0006984)	22	14	6.03	+	2.32	4.07E-04	3.69E-02
+regulation of transcription by RNA polymerase I (GO:0006356)	32	20	8.77	+	2.28	3.39E-05	4.31E-03
+rRNA processing (GO:0006364)	184	113	50.44	+	2.24	2.33E-22	5.33E-19
+positive regulation of miRNA metabolic process (GO:2000630)	28	17	7.68	+	2.21	3.47E-04	3.20E-02
+ribosome biogenesis (GO:0042254)	258	156	70.73	+	2.21	1.81E-29	2.07E-25
+negative regulation of myoblast fusion (GO:1901740)	43	26	11.79	+	2.21	6.45E-06	1.02E-03
+negative regulation of syncytium formation by plasma membrane fusion (GO:0034242)	43	26	11.79	+	2.21	6.45E-06	1.01E-03
+regulation of myoblast fusion (GO:1901739)	48	29	13.16	+	2.20	1.80E-06	3.17E-04
+positive regulation of stem cell population maintenance (GO:1902459)	39	23	10.69	+	2.15	3.73E-05	4.64E-03
+regulation of syncytium formation by plasma membrane fusion (GO:0060142)	51	30	13.98	+	2.15	3.89E-06	6.45E-04
+rRNA metabolic process (GO:0016072)	214	125	58.66	+	2.13	8.96E-22	1.71E-18
+regulation of stem cell population maintenance (GO:2000036)	55	32	15.08	+	2.12	1.97E-06	3.42E-04
+endoplasmic reticulum unfolded protein response (GO:0030968)	45	26	12.34	+	2.11	2.68E-05	3.52E-03
+regulation of ERBB signaling pathway (GO:1901184)	40	23	10.97	+	2.10	1.01E-04	1.16E-02
+regulation of biomineral tissue development (GO:0070167)	32	18	8.77	+	2.05	5.76E-04	4.81E-02
+cellular response to unfolded protein (GO:0034620)	56	29	15.35	+	1.89	1.19E-04	1.33E-02
+ribonucleoprotein complex biogenesis (GO:0022613)	405	203	111.02	+	1.83	3.39E-23	9.69E-20
+response to unfolded protein (GO:0006986)	78	38	21.38	+	1.78	5.93E-05	7.15E-03
+cellular response to topologically incorrect protein (GO:0035967)	68	32	18.64	+	1.72	5.43E-04	4.71E-02
+response to topologically incorrect protein (GO:0035966)	90	41	24.67	+	1.66	2.05E-04	2.14E-02
+RNA splicing, via transesterification reactions (GO:0000375)	229	103	62.78	+	1.64	7.96E-09	2.12E-06
+positive regulation of chromosome organization (GO:2001252)	85	38	23.30	+	1.63	5.71E-04	4.81E-02
+mRNA splicing, via spliceosome (GO:0000398)	224	99	61.41	+	1.61	5.09E-08	1.14E-05
+RNA splicing, via transesterification reactions with bulged adenosine as nucleophile (GO:0000377)	224	99	61.41	+	1.61	5.09E-08	1.12E-05
+RNA splicing (GO:0008380)	263	116	72.10	+	1.61	3.86E-09	1.08E-06
+cytoplasmic translation (GO:0002181)	157	68	43.04	+	1.58	1.79E-05	2.44E-03
+mRNA processing (GO:0006397)	299	129	81.97	+	1.57	2.99E-09	8.76E-07
+RNA processing (GO:0006396)	677	292	185.59	+	1.57	5.50E-20	5.72E-17
+chromatin remodeling (GO:0006338)	442	189	121.17	+	1.56	1.05E-12	5.47E-10
+epigenetic regulation of gene expression (GO:0040029)	196	83	53.73	+	1.54	6.85E-06	1.06E-03
+response to endoplasmic reticulum stress (GO:0034976)	167	69	45.78	+	1.51	1.02E-04	1.16E-02
+protein biosynthetic process (GO:0160307)	347	142	95.12	+	1.49	3.61E-08	8.43E-06
+translation (GO:0006412)	347	142	95.12	+	1.49	3.61E-08	8.26E-06
+RNA biosynthetic process (GO:0032774)	994	400	272.49	+	1.47	1.28E-20	1.83E-17
+chromatin organization (GO:0006325)	531	212	145.57	+	1.46	1.39E-10	4.68E-08
+nucleic acid biosynthetic process (GO:0141187)	1058	417	290.04	+	1.44	1.87E-19	1.79E-16
+mRNA metabolic process (GO:0016071)	439	173	120.35	+	1.44	2.45E-08	6.10E-06
+RNA metabolic process (GO:0016070)	1144	449	313.61	+	1.43	1.10E-20	1.79E-17
+positive regulation of DNA metabolic process (GO:0051054)	203	79	55.65	+	1.42	3.22E-04	3.02E-02
+positive regulation of cell population proliferation (GO:0008284)	310	118	84.98	+	1.39	3.17E-05	4.07E-03
+gene expression (GO:0010467)	1701	640	466.30	+	1.37	1.31E-24	4.98E-21
+negative regulation of gene expression (GO:0010629)	612	230	167.77	+	1.37	1.50E-08	3.82E-06
+regulation of mRNA metabolic process (GO:1903311)	255	95	69.90	+	1.36	5.95E-04	4.86E-02
+negative regulation of transcription by RNA polymerase II (GO:0000122)	491	179	134.60	+	1.33	7.07E-06	1.08E-03
+positive regulation of DNA-templated transcription (GO:0045893)	891	324	244.25	+	1.33	7.38E-10	2.28E-07
+positive regulation of RNA metabolic process (GO:0051254)	993	361	272.22	+	1.33	7.17E-11	2.56E-08
+positive regulation of RNA biosynthetic process (GO:1902680)	894	325	245.08	+	1.33	7.73E-10	2.33E-07
+positive regulation of transcription by RNA polymerase II (GO:0045944)	598	217	163.93	+	1.32	9.35E-07	1.70E-04
+regulation of cellular response to stress (GO:0080135)	367	133	100.61	+	1.32	1.60E-04	1.76E-02
+negative regulation of DNA-templated transcription (GO:0045892)	677	245	185.59	+	1.32	2.30E-07	4.62E-05
+positive regulation of cell differentiation (GO:0045597)	318	115	87.17	+	1.32	5.27E-04	4.61E-02
+negative regulation of RNA metabolic process (GO:0051253)	769	278	210.81	+	1.32	3.42E-08	8.16E-06
+nucleobase-containing compound biosynthetic process (GO:0034654)	1268	458	347.60	+	1.32	2.21E-13	1.26E-10
+negative regulation of RNA biosynthetic process (GO:1902679)	682	245	186.96	+	1.31	4.15E-07	7.78E-05
+macromolecule biosynthetic process (GO:0009059)	1928	691	528.53	+	1.31	4.26E-20	5.41E-17
+negative regulation of multicellular organismal process (GO:0051241)	395	141	108.28	+	1.30	2.66E-04	2.65E-02
+negative regulation of macromolecule biosynthetic process (GO:0010558)	1149	410	314.98	+	1.30	4.77E-11	1.82E-08
+negative regulation of nucleobase-containing compound metabolic process (GO:0045934)	851	302	233.29	+	1.29	5.66E-08	1.22E-05
+negative regulation of biosynthetic process (GO:0009890)	1184	420	324.58	+	1.29	6.64E-11	2.45E-08
+positive regulation of gene expression (GO:0010628)	535	189	146.66	+	1.29	3.94E-05	4.84E-03
+nucleic acid metabolic process (GO:0090304)	1569	554	430.12	+	1.29	3.70E-14	2.35E-11
+positive regulation of macromolecule biosynthetic process (GO:0010557)	1298	458	355.83	+	1.29	1.80E-11	7.10E-09
+positive regulation of biosynthetic process (GO:0009891)	1363	478	373.65	+	1.28	1.48E-11	6.03E-09
+regulation of transcription by RNA polymerase II (GO:0006357)	1239	434	339.65	+	1.28	2.38E-10	7.77E-08
+regulation of RNA metabolic process (GO:0051252)	1865	646	511.26	+	1.26	1.06E-14	7.60E-12
+regulation of DNA-templated transcription (GO:0006355)	1637	566	448.76	+	1.26	1.86E-12	9.27E-10
+regulation of multicellular organismal development (GO:2000026)	521	180	142.82	+	1.26	2.59E-04	2.60E-02
+negative regulation of macromolecule metabolic process (GO:0010605)	1375	475	376.94	+	1.26	2.48E-10	7.88E-08
+regulation of RNA biosynthetic process (GO:2001141)	1645	567	450.95	+	1.26	3.19E-12	1.46E-09
+positive regulation of multicellular organismal process (GO:0051240)	633	218	173.53	+	1.26	5.60E-05	6.81E-03
+regulation of cell differentiation (GO:0045595)	580	199	159.00	+	1.25	1.68E-04	1.80E-02
+positive regulation of macromolecule metabolic process (GO:0010604)	1687	578	462.47	+	1.25	6.38E-12	2.71E-09
+regulation of gene expression (GO:0010468)	2429	828	665.87	+	1.24	1.39E-17	1.22E-14
+regulation of multicellular organismal process (GO:0051239)	1119	381	306.76	+	1.24	1.90E-07	3.88E-05
+negative regulation of metabolic process (GO:0009892)	1474	498	404.08	+	1.23	3.74E-09	1.07E-06
+regulation of macromolecule biosynthetic process (GO:0010556)	2506	846	686.98	+	1.23	1.09E-16	8.90E-14
+regulation of nucleobase-containing compound metabolic process (GO:0019219)	2087	703	572.12	+	1.23	4.93E-13	2.69E-10
+regulation of biosynthetic process (GO:0009889)	2603	873	713.57	+	1.22	1.92E-16	1.46E-13
+positive regulation of metabolic process (GO:0009893)	1851	619	507.42	+	1.22	1.30E-10	4.51E-08
+biosynthetic process (GO:0009058)	2556	843	700.69	+	1.20	1.38E-13	8.30E-11
+cellular component biogenesis (GO:0044085)	1722	561	472.06	+	1.19	1.34E-07	2.78E-05
+regulation of macromolecule metabolic process (GO:0060255)	2976	968	815.83	+	1.19	2.91E-14	1.96E-11
+nucleobase-containing compound metabolic process (GO:0006139)	1930	627	529.08	+	1.19	2.47E-08	6.02E-06
+regulation of primary metabolic process (GO:0080090)	2788	902	764.29	+	1.18	2.83E-12	1.35E-09
+regulation of metabolic process (GO:0019222)	3249	1032	890.67	+	1.16	4.23E-12	1.86E-09
+negative regulation of cellular process (GO:0048523)	2534	793	694.66	+	1.14	2.71E-07	5.16E-05
+positive regulation of cellular process (GO:0048522)	2899	901	794.72	+	1.13	8.32E-08	1.76E-05
+negative regulation of biological process (GO:0048519)	2630	815	720.98	+	1.13	1.22E-06	2.18E-04
+macromolecule metabolic process (GO:0043170)	3395	1051	930.69	+	1.13	4.61E-09	1.26E-06
+positive regulation of biological process (GO:0048518)	3041	937	833.65	+	1.12	2.65E-07	5.14E-05
+cellular component organization or biogenesis (GO:0071840)	3219	967	882.44	+	1.10	3.14E-05	4.09E-03
+primary metabolic process (GO:0044238)	4128	1230	1131.63	+	1.09	2.82E-06	4.81E-04
+regulation of cellular process (GO:0050794)	5166	1510	1416.18	+	1.07	5.46E-06	8.80E-04
+regulation of biological process (GO:0050789)	5313	1534	1456.48	+	1.05	1.62E-04	1.76E-02
+biological regulation (GO:0065007)	5495	1581	1506.37	+	1.05	2.51E-04	2.54E-02
+phosphorus metabolic process (GO:0006793)	633	135	173.53	-	.78	3.05E-04	2.88E-02
+organophosphate metabolic process (GO:0019637)	606	126	166.13	-	.76	1.28E-04	1.43E-02
+carbohydrate derivative metabolic process (GO:1901135)	541	106	148.31	-	.71	1.79E-05	2.47E-03
+carbohydrate derivative biosynthetic process (GO:1901137)	345	65	94.58	-	.69	2.10E-04	2.17E-02
+nucleotide metabolic process (GO:0009117)	263	48	72.10	-	.67	5.59E-04	4.74E-02
+purine nucleotide metabolic process (GO:0006163)	223	38	61.13	-	.62	3.28E-04	3.05E-02
+monoatomic cation homeostasis (GO:0055080)	198	33	54.28	-	.61	4.93E-04	4.34E-02
+cell junction organization (GO:0034330)	193	32	52.91	-	.60	4.29E-04	3.80E-02
+monoatomic ion homeostasis (GO:0050801)	202	33	55.38	-	.60	2.26E-04	2.31E-02
+purine ribonucleotide metabolic process (GO:0009150)	173	28	47.43	-	.59	5.47E-04	4.71E-02
+nucleotide biosynthetic process (GO:0009165)	140	21	38.38	-	.55	5.55E-04	4.74E-02
+generation of precursor metabolites and energy (GO:0006091)	222	33	60.86	-	.54	8.68E-06	1.29E-03
+energy derivation by oxidation of organic compounds (GO:0015980)	189	25	51.81	-	.48	3.15E-06	5.29E-04
+purine nucleotide biosynthetic process (GO:0006164)	114	15	31.25	-	.48	3.02E-04	2.88E-02
+cellular respiration (GO:0045333)	156	20	42.77	-	.47	1.67E-05	2.33E-03
+aerobic respiration (GO:0009060)	144	18	39.48	-	.46	1.87E-05	2.52E-03
+regulation of mitotic nuclear division (GO:0007088)	86	10	23.58	-	.42	5.79E-04	4.80E-02
+regulation of nuclear division (GO:0051783)	89	10	24.40	-	.41	2.90E-04	2.82E-02
+electron transport chain (GO:0022900)	89	10	24.40	-	.41	2.90E-04	2.79E-02
+purine ribonucleoside triphosphate biosynthetic process (GO:0009206)	74	7	20.29	-	.35	2.04E-04	2.17E-02
+purine nucleoside triphosphate biosynthetic process (GO:0009145)	74	7	20.29	-	.35	2.04E-04	2.15E-02
+proton transmembrane transport (GO:1902600)	111	9	30.43	-	.30	5.08E-07	9.38E-05
+ATP biosynthetic process (GO:0006754)	67	5	18.37	-	.27	8.23E-05	9.72E-03
+respiratory electron transport chain (GO:0022904)	82	6	22.48	-	.27	8.38E-06	1.26E-03
+aerobic electron transport chain (GO:0019646)	73	5	20.01	-	.25	1.59E-05	2.25E-03
+mitochondrial ATP synthesis coupled electron transport (GO:0042775)	74	5	20.29	-	.25	1.05E-05	1.55E-03
+ATP synthesis coupled electron transport (GO:0042773)	74	5	20.29	-	.25	1.05E-05	1.53E-03
+proton motive force-driven ATP synthesis (GO:0015986)	61	4	16.72	-	.24	6.87E-05	8.19E-03
+oxidative phosphorylation (GO:0006119)	89	5	24.40	-	.20	2.41E-07	4.76E-05
+proton motive force-driven mitochondrial ATP synthesis (GO:0042776)	57	3	15.63	-	.19	3.53E-05	4.44E-03
+regulation of meiotic cell cycle (GO:0051445)	34	1	9.32	-	.11	3.68E-04	3.37E-02
