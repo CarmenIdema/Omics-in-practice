@@ -1,0 +1,71 @@
+awk 'BEGIN{OFS="\t"}
+{
+    if($6=="+")
+        print $1,$2,$2+1,$4,$5,$6;
+    else
+        print $1,$3-1,$3,$4,$5,$6
+}' GRCh38.annotation.bed > TSS.bed
+
+awk 'BEGIN{OFS="\t"}
+{
+    start=$2-2000;
+    end=$3+2000;
+    if(start<0) start=0;
+    print $1,start,end,$4,$5,$6
+}' TSS.bed > promoters_2kb.bed
+
+grep -v '^track' TCF12_ENCFF912LXU.bed > TCF12.bed
+
+bedtools intersect -wa -wb -a promoters_2kb.bed -b TCF12.bed > TCF12_promoter_overlap.tsv
+
+bedtools intersect -wa -wb -a promoters_2kb.bed -b H3K27ac.bed > H3K27ac_overlap.tsv
+
+bedtools intersect -wa -wb -a promoters_2kb.bed -b H3K4me3.bed > H3K4me3_overlap.tsv
+
+bedtools intersect -wa -wb -a promoters_2kb.bed -b H3K27me3.bed > H3K27me3_overlap.tsv
+
+for mark in TCF12 H3K27ac H3K4me3 H3K27me3
+do
+    if [ "$mark" = "TCF12" ]; then
+        infile="TCF12_promoter_overlap.tsv"
+    else
+        infile="${mark}_overlap.tsv"
+    fi
+    awk 'BEGIN{OFS="\t"}
+    {
+        gene=$4
+        score=$13
+        if(!(gene in max) || score>max[gene])
+            max[gene]=score
+    }
+    END{
+        for(g in max)
+            print g,max[g]
+    }' "$infile" > "${mark}_gene_scores.tsv"
+done
+
+awk 'BEGIN{OFS="\t"}
+{
+    if ($3=="transcript" && match($0,/gene_id "[^"]+"/)) {
+        gene=substr($0,RSTART+9,RLENGTH-10)
+        match($0,/transcript_id "[^"]+"/)
+        transcript=substr($0,RSTART+15,RLENGTH-16)
+        print transcript,gene
+    }
+}' /scratch/cidema/genomes/GRCh38/GRCh38.annotation.gtf > transcript_to_gene.tsv
+
+for mark in TCF12 H3K27ac H3K4me3 H3K27me3
+do
+    awk 'BEGIN{OFS="\t"}
+    NR==FNR {map[$1]=$2; next}
+    $1 in map {
+        gene=map[$1]
+        score=$2
+        if(!(gene in max) || score>max[gene])
+            max[gene]=score
+    }
+    END{
+        for(g in max)
+            print g,max[g]
+    }' transcript_to_gene.tsv ${mark}_gene_scores.tsv > ${mark}_gene_scores_ENSG.tsv
+done
